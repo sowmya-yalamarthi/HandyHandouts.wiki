@@ -1,1 +1,1 @@
-Welcome to the HandyHandouts wiki!
+## Welcome to the HandyHandouts wiki!
