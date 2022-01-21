@@ -1,6 +1,6 @@
 Wednesday- January 19, 2022 :
 
-I have created Wiki pages and Repo for our project and mainly concentrated on features that should be included in our project.
+I have created a Wiki page and Repo for our project and mainly concentrated on features that should be included in our project. This week I have worked on what would be the requirements that are necessary for our project.
 
 Friday - January 14, 2022:
 
