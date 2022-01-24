@@ -1,6 +1,6 @@
 ### Friday - January 21, 2022:
 
-I have worked on learning how to develop different components using Angular.
+I have worked on learning how to develop different components using Angular. And I had some discussions with my team about what are features we are going to develop during this project, some of the issues and requirements of the project.
 
 ### Wednesday - January 19, 2022 :
 
