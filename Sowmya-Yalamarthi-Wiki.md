@@ -1,8 +1,12 @@
-Wednesday- January 19, 2022 :
+### Friday - January 21, 2022:
 
-I have created a Wiki page and Repo for our project and mainly concentrated on features that should be included in our project. This week I have worked on what would be the requirements that are necessary for our project.
+I have worked on learning how to develop different components using Angular.
 
-Friday - January 14, 2022:
+### Wednesday - January 19, 2022 :
+
+I have created a Wiki page and Repo for our project and mainly concentrated on features that should be included in our project. This week I have worked on what would be the requirements that are necessary for our project. I have also created milestones with appropriate issues with it.
+
+### Friday - January 14, 2022:
 
 In this week I focused on finalizing the project and worked on searching different technology stacks that would enhance our project.
 
