@@ -1,6 +1,6 @@
 ### Friday - January 21, 2022:
 
-I had some discussions with my team about what are features we are going to develop during this project, some of the issues and requirements of the project. I have also worked on creating UI sketches that would help to move on and to implement them.
+I had some discussions with my team about finalizing features that we are going to develop during this project, some of the issues and requirements of the project. I have also worked on creating UI sketches that would help to move on and to implement them.
 
 ### Wednesday - January 19, 2022 :
 
