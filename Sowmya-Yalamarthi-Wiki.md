@@ -1,10 +1,7 @@
-### Thursday - January 27, 2022:
-
-
 
 ### Monday - January 24, 2022:
 
-
+Setting up a java project using spring boot locally, and setting up a MySql server for the database.
 
 ### Friday - January 21, 2022:
 
