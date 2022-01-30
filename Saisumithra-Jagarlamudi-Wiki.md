@@ -1,3 +1,11 @@
+**Thursday - January 27, 2022:**
+
+Creating angular project using angular commands, setting up bootstrap component to load initial app component.
+
+**Monday - January 24, 2022:**
+
+Working on the User interface sketches and finalized the login pages of our project.
+
 **Friday - January 21, 2022:**
 
 I have discussed on some of the other issues of the project and how those to be resolved. And discussed about the requirements and benefits of the project. 
