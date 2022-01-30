@@ -1,3 +1,8 @@
+**Sunday - January 30, 2022:**
+
+I have worked on Request for Proposal and added proposal.md.
+[link](24a47242a301a17835a805c2720013e778854bb5)
+
 **Thursday - January 27, 2022:**
 
 Creating angular project using angular commands, setting up bootstrap component to load initial app component.
