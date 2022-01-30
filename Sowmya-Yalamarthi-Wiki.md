@@ -1,3 +1,6 @@
+### Saturday - January 29, 2022:
+I have set up my local with all my stacks properly deployed and running appropriately.
+[UI set up commit link:](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/639b43a2e7ff0bf69416e2aa14fb1e604ea3c0b4)
 
 ### Monday - January 24, 2022:
 
