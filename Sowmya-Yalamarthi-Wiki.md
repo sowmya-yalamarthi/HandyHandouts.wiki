@@ -1,10 +1,19 @@
+### Sunday - January 30, 2022:
+created a repo for the backend and created components in it and have committed changes. 
+
+[backend set up commit](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commits/main)
+
 ### Saturday - January 29, 2022:
 I have set up my local with all my stacks properly deployed and running appropriately.
+
 [UI set up commit link:](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/639b43a2e7ff0bf69416e2aa14fb1e604ea3c0b4)
+
+### Thursday - January 27, 2022:
+I have worked on creating UI components for setting up angular basic structure in order to deploy application.
 
 ### Monday - January 24, 2022:
 
-Setting up a java project using spring boot locally, and setting up a MySql server for the database.
+Setting up a java project using spring boot locally as a part of the backend, and setting up a MySql server for the database.
 
 ### Friday - January 21, 2022:
 
