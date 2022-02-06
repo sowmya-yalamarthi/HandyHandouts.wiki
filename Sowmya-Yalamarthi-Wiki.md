@@ -1,3 +1,14 @@
+### Sunday - February 6, 2022:
+
+I have created an app component in order to develop a home page and added some styling components to it. the links to the appropriate commits are as follows:
+
+[commit link for adding component.html](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/ae42aefc858fd380a656d3eb34fa112b07ed6e4e)
+[commit link for adding stylings in component.scss](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/c78dc15bea7545a2526771d5f6df980dc28eeace)
+
+### Thursday - February 2, 2022:
+
+I have 
+
 ### Sunday - January 30, 2022:
 created a repo for the backend and created components in it and have committed changes. 
 
