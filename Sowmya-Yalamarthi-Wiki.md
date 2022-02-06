@@ -7,7 +7,7 @@ I have created an app component in order to develop a home page and added some s
 
 ### Thursday - February 2, 2022:
 
-I have 
+I have worked on how to design an effective home page with appropriate stylings to it and tried it in my local.
 
 ### Sunday - January 30, 2022:
 created a repo for the backend and created components in it and have committed changes. 
