@@ -1,3 +1,13 @@
+**Sunday - February 6, 2022:**
+
+I have added index page and created styling for the home page.
+[styling added link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/a7ed86f119f56e53e6c0667e6f1ec212ae8e3377)
+[index page link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/1d82fd8cb22414df456e91d535204a39ca8d901f)
+
+**Thursday - February 2, 2022:**
+
+I have created components for home page, and discussed on how to create pages.
+
 **Sunday - January 30, 2022:**
 
 I have worked on Request for Proposal and added proposal.md.
