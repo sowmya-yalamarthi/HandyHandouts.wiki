@@ -1,3 +1,8 @@
+**Wednesday - February 9, 2022:**
+
+I have added stylings to the login page.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/c2a3ec64255f13ed41754f5bcddf1aa200c837cc)
+
 **Sunday - February 6, 2022:**
 
 I have added index page and created styling for the home page.
