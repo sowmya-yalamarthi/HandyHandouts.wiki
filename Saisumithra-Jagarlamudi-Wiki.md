@@ -1,3 +1,8 @@
+**Thursday - February 10, 2022:**
+
+I have added components to the home page and created register page.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/e20f9e5e6605109b6be4e6a695051f7f72ae102a)
+
 **Wednesday - February 9, 2022:**
 
 I have added stylings to the login page.
