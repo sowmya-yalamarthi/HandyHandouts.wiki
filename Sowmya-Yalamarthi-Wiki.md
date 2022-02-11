@@ -1,3 +1,9 @@
+### Thursday - February 10,2022:
+
+I have created the register module and added stylings to the register component.
+
+[commit link for adding register.component.scss](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/f02311e7b8ca7507b9d4b98498c882d34cceb1d8)
+
 ### Wednesday - February 9,2022:
 
 I have worked on developing a login module and added login component Html in it. the commit link is given below:
@@ -28,7 +34,7 @@ I have set up my local with all my stacks properly deployed and running appropri
 [UI set up commit link:](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/639b43a2e7ff0bf69416e2aa14fb1e604ea3c0b4)
 
 ### Thursday - January 27, 2022:
-I have worked on creating UI components for setting up angular basic structure in order to deploy application.
+I have worked on creating UI components for setting up angular basic structure in order to deploy our application.
 
 ### Monday - January 24, 2022:
 
