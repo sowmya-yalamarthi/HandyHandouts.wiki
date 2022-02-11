@@ -1,3 +1,9 @@
+### Wednesday - February 9,2022:
+
+I have worked on developing a login module and added login component Html in it. the commit link is given below:
+
+[commit link for adding login-component.html](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/b38cafd26ef9c6f9ae391e1f2e68b9cbcbc8929f)
+
 ### Sunday - February 6, 2022:
 
 I have created an app component in order to develop a home page and added some styling components to it. the links to the appropriate commits are as follows:
