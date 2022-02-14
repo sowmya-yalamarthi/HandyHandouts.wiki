@@ -1,6 +1,13 @@
+### Sunday - February 13,2022:
+
+I have worked on creating API integration for the save message.
+
+[commit link for API integration for the save message](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/63703ab59c3581794a45f25ff6eabb0d8f95ce1d)
+
+
 ### Saturday - February 12,2022:
 
-I have created configuration files in the backend. 
+I have created configuration files in the backend, changed prod and application properties as a part of the deployment, and deployed the backend to heroku.
 
 [commit link for adding config files](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/080b09bb793c4ef66135cea51042ac8f2437ec24)
 
