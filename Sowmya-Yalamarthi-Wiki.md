@@ -1,3 +1,12 @@
+### Saturday - February 12,2022:
+
+I have created configuration files in the backend. 
+
+[commit link for adding config files](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/080b09bb793c4ef66135cea51042ac8f2437ec24)
+[commit link for changing prod properties in backend](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/b4197d159f215878b3837518c97fab68be603c70)
+[commit link for changing properties in backend](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/7447c910efc172cd4cacb97fa66670c5b223ef76)
+
+
 ### Thursday - February 10,2022:
 
 I have created the register module and added stylings to the register component.
