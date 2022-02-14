@@ -1,3 +1,8 @@
+**Sunday - February 13, 2022:**
+
+I have done API integration for get message and deployed front end to Heroku.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/6512cdacb5e54d3c9707dc246f6aee6e1801299e)
+ 
 **Thursday - February 10, 2022:**
 
 I have added components to the home page and created register page.
