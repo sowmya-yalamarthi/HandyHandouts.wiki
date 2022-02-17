@@ -1,6 +1,7 @@
 ### Wednesday - February 16,2022:
 
 I have worked on creating content components as a part of developing the home page and added some stylings to it.
+
 [commit link for adding components](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/3a13cc0b0ded5e9d4e870ba91be1d64c107c3dc2)
 
 ### Sunday - February 13,2022:
@@ -12,7 +13,7 @@ I have worked on developing API integration for the save message.
 
 ### Saturday - February 12,2022:
 
-I have created configuration files in the backend, changed prod and application properties as a part of the deployment, and deployed the backend to the heroku.
+I have created configuration files in the backend, changed prod and application properties as a part of the deployment, and deployed the backend to the Heroku.
 
 [commit link for adding config files](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/080b09bb793c4ef66135cea51042ac8f2437ec24)
 
