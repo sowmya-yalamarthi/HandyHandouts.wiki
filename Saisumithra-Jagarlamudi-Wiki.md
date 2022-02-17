@@ -1,3 +1,8 @@
+**Wednesday - February 16, 2022:**
+
+I have added routing for the login page.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/dc8278087136347ef85495b79795a0a7bc2ef236)
+
 **Sunday - February 13, 2022:**
 
 I have done API integration for get message and deployed front end to Heroku.
