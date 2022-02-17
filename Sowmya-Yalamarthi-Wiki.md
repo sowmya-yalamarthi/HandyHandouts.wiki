@@ -1,6 +1,11 @@
+### Wednesday - February 16,2022:
+
+I have worked on creating content components as a part of developing the home page and added some stylings to it.
+[commit link for adding components](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/3a13cc0b0ded5e9d4e870ba91be1d64c107c3dc2)
+
 ### Sunday - February 13,2022:
 
-I have worked on creating API integration for the save message.
+I have worked on developing API integration for the save message.
 
 [commit link for API integration for the save message](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/63703ab59c3581794a45f25ff6eabb0d8f95ce1d)
 
