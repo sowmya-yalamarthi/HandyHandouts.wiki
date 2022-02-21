@@ -1,3 +1,8 @@
+**Sunday - February 20, 2022:**
+
+**Friday - February 18, 2022:**
+I have implemented google analytics and sonar Cloud.
+
 **Wednesday - February 16, 2022:**
 
 I have added routing for the login page.
