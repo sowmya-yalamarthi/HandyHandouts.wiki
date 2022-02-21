@@ -1,3 +1,11 @@
+### Sunday - February 20,2022:
+
+
+
+### Friday - February 18,2022:
+
+I have implemented google actions and created pipelines in Heroku.
+
 ### Wednesday - February 16,2022:
 
 I have worked on creating content components as a part of developing the home page and added some stylings to it.
