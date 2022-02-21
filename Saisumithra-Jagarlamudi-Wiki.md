@@ -1,6 +1,10 @@
 **Sunday - February 20, 2022:**
 
+I have added functionality to the login page.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/b8a51e429e066e87ef981d12ff5d1fbdd23e0daa)
+
 **Friday - February 18, 2022:**
+
 I have implemented google analytics and sonar Cloud.
 
 **Wednesday - February 16, 2022:**
