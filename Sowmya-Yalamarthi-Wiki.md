@@ -1,3 +1,11 @@
+### Tuesday - February 22,2022:
+
+I have worked on the backend by developing security and services, created login and register Api's, and worked on validating the register components 
+
+[Commit link for adding backend services](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/405f2d0eec1d3abb0f6faa0a949f002a5771bafb)
+
+[Commit link for adding backend services1](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/fc537b1644ec00dacac2ce0504b7ae69e555de9e)
+
 ### Sunday - February 20,2022:
 
 I have worked on creating a login component base test case.
