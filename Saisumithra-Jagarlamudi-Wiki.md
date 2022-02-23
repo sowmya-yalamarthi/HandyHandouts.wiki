@@ -1,3 +1,8 @@
+**Tuesday - February 22, 2022:**
+
+I have added backend code for the login page by adding API's.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/232befe3250b9ca228f2897d5329cd5454d866e5)
+
 **Sunday - February 20, 2022:**
 
 I have added functionality to the login page.
