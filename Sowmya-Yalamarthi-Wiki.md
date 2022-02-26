@@ -1,3 +1,9 @@
+### Saturday - February 26,2022:
+
+I have worked on Adding JWT tokens and Error validations for login components.
+
+[Commit link for adding error validations](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/aa4ddd51dfc21a897e6198ee059353a7a9867070)
+
 ### Friday - February 25,2022:
 
 I have worked on creating login services and fixed some errors in the login component.
