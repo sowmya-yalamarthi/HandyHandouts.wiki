@@ -1,3 +1,9 @@
+### Friday - February 25,2022:
+
+I have worked on creating login services and fixed some errors in the login component.
+
+[Commit link for adding login service](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/8cb6941eabfbd025f240b68aedd8c996304e3a96)
+
 ### Tuesday - February 22,2022:
 
 I have worked on the backend by developing security and services, created login and register Api's, and worked on validating the register components 
