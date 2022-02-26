@@ -1,3 +1,8 @@
+**Friday - February 25, 2022:**
+
+I have added front end code for the register page by adding register services and fixed some errors in code.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/34f7f268d0cc3cd3ff53c47ad8d9747671e4c114)
+
 **Tuesday - February 22, 2022:**
 
 I have added backend code for the login page by adding API's.
