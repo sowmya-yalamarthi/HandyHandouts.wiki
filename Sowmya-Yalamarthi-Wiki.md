@@ -1,3 +1,9 @@
+### Monday - February 28,2022:
+
+I have worked on changing the login and register view and also worked on testing.
+
+[Commit link for changes](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/cd3a79617a160bbd50a626afdd14ac43c954d739)
+
 ### Saturday - February 26,2022:
 
 I have worked on Adding JWT tokens and Error validations for login components.
