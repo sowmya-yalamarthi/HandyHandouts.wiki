@@ -1,3 +1,7 @@
+**Tuesday - February 28, 2022**
+
+I have worked on testing code.
+
 **Friday - February 25, 2022:**
 
 I have added front end code for the register page by adding register services and fixed some errors in code.
