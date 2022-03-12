@@ -1,3 +1,9 @@
+### Wednesday - March 2,2022:
+
+I have worked on updating the YAML file in order to prettify code.
+
+(commit link for updated YAML file)[https://github.com/sowmya-yalamarthi/HandyHandouts/commit/d278e31f9880347197f4a2411e309e7270d6b958]
+
 ### Monday - February 28,2022:
 
 I have worked on changing the login and register view and also worked on testing.
