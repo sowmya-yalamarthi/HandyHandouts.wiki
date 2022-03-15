@@ -1,6 +1,7 @@
 **Monday - March 14, 2022**
 
-
+I have worked on responsive components to register page.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/f1498b63c0989a64aa451ff6d4587c70e3549798)
 
 **Saturday - March 5, 2022**
 
