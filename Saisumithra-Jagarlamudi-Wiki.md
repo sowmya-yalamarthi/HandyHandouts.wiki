@@ -1,4 +1,16 @@
-**Tuesday - February 28, 2022**
+**Monday - March 14, 2022**
+
+
+
+**Saturday - March 5, 2022**
+
+I have worked on some of the issues in the code. 
+
+**Wednesday - March 2, 2022**
+
+I have been working on Github connection for register and login pages.
+
+**Monday - February 28, 2022**
 
 I have worked on testing code.
 [Link](https://github.com/sowmya-yalamarthi/Handy-Handouts-Doc/commit/3ee0129910cc7c3c94367ee90f603e708c81416e)
