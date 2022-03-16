@@ -1,6 +1,7 @@
 ### Monday - March 14,2022:
 
 I have worked on login page responsiveness after adding a footer.
+
 [commit link for responsive login page ](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/ae4c8b67eb73d777bb6f5c554b65a649ffe5bf74)
 
 ### Saturday - March 5,2022:
