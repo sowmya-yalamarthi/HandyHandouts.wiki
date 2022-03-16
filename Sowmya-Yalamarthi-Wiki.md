@@ -1,9 +1,17 @@
+### Monday - March 14,2022:
+
+I have worked on login page responsiveness after adding a footer.
+[commit link for responsive login page ](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/ae4c8b67eb73d777bb6f5c554b65a649ffe5bf74)
+
+### Saturday - March 5,2022:
+
+I have worked on some code issues in codacy.
+
 ### Wednesday - March 2,2022:
 
 I have worked on updating the YAML file in order to prettify code.
 
 [commit link for updated YAML file](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/d278e31f9880347197f4a2411e309e7270d6b958)
-
 
 ### Monday - February 28,2022:
 
