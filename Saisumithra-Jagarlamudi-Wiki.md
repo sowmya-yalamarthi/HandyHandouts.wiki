@@ -1,3 +1,17 @@
+**Monday - March 21, 2022**
+
+I have worked on the generating selenium test reports.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/a9ddc4fe99b82018e0d53e7d765a1cf9ec0b5df9)
+
+
+**Saturday - March 19, 2022**
+
+I have worked on the testing part.
+
+**Wednesday - March 16, 2022**
+
+I have worked on adding books to the database.
+
 **Monday - March 14, 2022**
 
 I have worked on responsive components to register page.
