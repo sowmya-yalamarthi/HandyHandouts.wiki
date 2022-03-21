@@ -1,3 +1,17 @@
+### Monday - March 21,2022:
+
+I have worked on adding reports in selenium testing and added steps to it in the readme.md
+
+[Commit link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/de3d704829456b1542b3cceaa8f08246ae0c7f53)
+
+### Saturday - March 19,2022:
+
+I have worked on generating selenium test reports using cucumber.
+
+### Wednesday - March 16,2022:
+
+I have worked on creating books attributes in the database.
+
 ### Monday - March 14,2022:
 
 I have worked on login page responsiveness after adding a footer.
