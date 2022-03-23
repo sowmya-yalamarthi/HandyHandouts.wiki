@@ -1,3 +1,9 @@
+### Wednesday - March 23,2022:
+
+I have worked on authentication using GitHub social connections using Auth0. 
+
+[commit link ](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/10e0e9b93563201e62480b1317d24f67d9a32a30)
+
 ### Monday - March 21,2022:
 
 I have worked on adding reports in selenium testing and added steps to it in the readme.md
