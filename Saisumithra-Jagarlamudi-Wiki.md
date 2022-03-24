@@ -1,3 +1,7 @@
+**Wednesday - March 23, 2022**
+
+I have worked on authentication and connected our application to GitHub.
+
 **Monday - March 21, 2022**
 
 I have worked on the generating selenium test reports.
