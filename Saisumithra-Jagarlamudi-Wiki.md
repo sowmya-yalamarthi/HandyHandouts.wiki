@@ -1,3 +1,8 @@
+**Friday - March 25, 2022**
+
+I have added logout functionality for the Auth0 Application.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/1dba9377a7f63b7aa930331983334e3e4eaae079)
+
 **Wednesday - March 23, 2022**
 
 I have worked on authentication and connected our application to GitHub.
