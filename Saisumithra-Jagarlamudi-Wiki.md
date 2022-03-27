@@ -1,3 +1,8 @@
+**Sunday - March 27, 2022**
+
+I have added books list to the data base.
+[Link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/2b5416536bbc5cd814fb1ebc254f9cc322f7c345) 
+
 **Friday - March 25, 2022**
 
 I have added logout functionality for the Auth0 Application.
