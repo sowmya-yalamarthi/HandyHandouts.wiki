@@ -1,3 +1,17 @@
+### Sunday - March 27,2022:
+
+I have worked on adding Auth0 configurations and changed the navigations to login and logout after adding Auth0.
+
+[commit link for adding Auth0 config](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/5d931fcb0479289a8a8034d53e230b2a8fdff222)
+
+[Commit link for adding navigations](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/9040d6d02fcdfeead0ccbc4dd85ba883781d4250)
+
+### Saturday - March 26,2022:
+
+Added books components and logout functionality. I have also worked on Auth0 using GitHub social connections and fixed some of the errors while connecting to Auth0. 
+
+[commit link ](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/9a40ae6fc42782afab17c213551e25136027d10d)
+
 ### Wednesday - March 23,2022:
 
 I have worked on authentication using GitHub social connections using Auth0. 
