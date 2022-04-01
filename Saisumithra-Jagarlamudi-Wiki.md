@@ -1,3 +1,11 @@
+**Friday - April 1, 2022**
+
+I am working on the Swagger implementation.
+
+**Tuesday - March 29, 2022**
+
+I and my team working on swagger implementation and it is working locally and trying to implement it on open API.
+
 **Sunday - March 27, 2022**
 
 I have added books list to the data base.
