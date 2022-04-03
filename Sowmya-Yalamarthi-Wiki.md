@@ -1,3 +1,21 @@
+### Saturday - April 2,2022:
+
+Integrated swagger after successfully adding the dependencies and fixed issues according to get it done.
+
+[Commit Link](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/34e1f9a8b5277bd112d8043a64bb8559b1234e36)
+
+### Thursday - March 31,2022:
+
+Added bean configurations in order to change the versions in spring boot for integrating swagger.
+
+[commit link](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/dd59f79253842e85fcfe63bc73f4ea77dc61513c)
+
+### Monday - March 28,2022:
+
+Added images to books and worked on swagger integration and fixed issues regarding the spring boot versions.
+
+[Commit link](https://github.com/sowmya-yalamarthi/HandyHandouts/commit/dc6ab61144844033edfce90d5167b75202f8111a)
+
 ### Sunday - March 27,2022:
 
 I have worked on adding Auth0 configurations and changed the navigations to login and logout after adding Auth0.
