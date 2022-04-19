@@ -1,3 +1,11 @@
+
+
+### Wednesday - April 6,2022:
+
+updated books components and added responding configurations to develop a swagger.
+
+[Commit link](https://github.com/sowmya-yalamarthi/HandyHandouts-Backend/commit/fd07c99264e21007a85a7e7352568bea35e9b2d2)
+
 ### Saturday - April 2,2022:
 
 Integrated swagger after successfully adding the dependencies and fixed issues according to get it done.
